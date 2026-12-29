@@ -1,5 +1,8 @@
 # Planora AI — Intelligent Event Planning Assistant
+<p align="center">
 [![How it works](https://www.gitskins.com/api/badge/diagram?repo=soumojit-dev/Planora-AI)](https://www.gitskins.com/soumojit-dev/Planora-AI)
+  </p>
+
 
 <p align="center">
   <strong>Plan meaningful moments. Leave the chaos to us.</strong><br/>
